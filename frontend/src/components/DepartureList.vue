@@ -53,6 +53,7 @@ function key(departure: Departure): string {
 
 <style scoped>
 .departures {
+  container-type: inline-size;
   padding: 0;
   list-style: none;
   background-color: var(--color-surface);
@@ -162,7 +163,7 @@ function key(departure: Departure): string {
   color: var(--color-text-secondary);
 }
 
-@media (max-width: 420px) {
+@container (max-width: 420px) {
   .departure {
     grid-template-columns: 3.25rem 3.75rem minmax(0, 1fr) auto;
     gap: 8px;

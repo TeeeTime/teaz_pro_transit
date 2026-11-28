@@ -250,6 +250,7 @@ onBeforeUnmount(() => {
 }
 
 .journey {
+  container-type: inline-size;
   position: fixed;
   top: 0;
   right: 0;
@@ -531,7 +532,7 @@ onBeforeUnmount(() => {
   white-space: nowrap;
 }
 
-@media (max-width: 420px) {
+@container (max-width: 420px) {
   .journey {
     padding: 16px 12px 24px;
   }

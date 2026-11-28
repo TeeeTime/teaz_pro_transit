@@ -8,6 +8,7 @@
 /* App-wide building blocks shared by the views. */
 
 .view {
+  container-type: inline-size;
   max-width: 880px;
   margin: 0 auto;
   padding: 32px 24px 64px;
@@ -87,7 +88,7 @@
   color: var(--color-text-secondary);
 }
 
-@media (max-width: 420px) {
+@container (max-width: 420px) {
   .view {
     padding: 24px 12px 48px;
   }
