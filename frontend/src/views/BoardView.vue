@@ -110,7 +110,7 @@ onBeforeUnmount(() => {
             · updated {{ clock(board.generatedAt) }}
           </p>
         </div>
-        <button type="button" class="button" @click="picking = true">Change stop</button>
+        <button type="button" class="btn" @click="picking = true">Change stop</button>
       </header>
 
       <template v-if="board">

@@ -158,14 +158,14 @@ onBeforeUnmount(() => {
           </p>
         </div>
       </div>
-      <button ref="closeButton" type="button" class="button" @click="emit('close')">Close</button>
+      <button ref="closeButton" type="button" class="btn" @click="emit('close')">Close</button>
     </header>
 
     <p v-if="error" class="notice notice--error" role="alert">{{ error }}</p>
 
     <template v-if="journey">
       <div class="journey__position" :class="{ 'journey__position--alert': journey.canceled }" role="status">
-        <span class="label">{{ journey.tracked ? 'Live position' : 'Per timetable' }}</span>
+        <span class="section-label">{{ journey.tracked ? 'Live position' : 'Per timetable' }}</span>
         <span class="journey__summary">{{ summary }}</span>
         <span class="journey__updated">
           <template v-if="journey.tracked">Realtime</template>

@@ -81,7 +81,7 @@ function isNearby(station: Station | NearbyStation): station is NearbyStation {
   <section class="picker">
     <div class="picker__head">
       <h1 class="view__title">Pick your stop</h1>
-      <button v-if="cancelable" type="button" class="button" @click="emit('cancel')">Cancel</button>
+      <button v-if="cancelable" type="button" class="btn" @click="emit('cancel')">Cancel</button>
     </div>
     <p class="picker__hint">Bus stop, tram stop or train station. Its next departures will show here.</p>
 
@@ -100,7 +100,7 @@ function isNearby(station: Station | NearbyStation): station is NearbyStation {
           />
         </span>
       </label>
-      <button type="button" class="button" @click="nearMe">Stops near me</button>
+      <button type="button" class="btn" @click="nearMe">Stops near me</button>
     </div>
 
     <p v-if="error" class="notice notice--error" role="alert">{{ error }}</p>
@@ -144,7 +144,6 @@ function isNearby(station: Station | NearbyStation): station is NearbyStation {
   display: flex;
   flex: 1 1 260px;
   flex-direction: column;
-  gap: 4px;
 }
 
 .picker__input-wrap {
